@@ -3,7 +3,4 @@ pandas
 folium
 streamlit-folium
 plotly
-sqlalchemy
-psycopg2-binary
-psycopg[binary]
 fpdf
